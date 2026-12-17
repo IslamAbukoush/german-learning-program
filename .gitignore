@@ -1,0 +1,6 @@
+/public/
+/.vercel/
+/app/data/audio.sqlite
+__pycache__/
+*.pyc
+.env*

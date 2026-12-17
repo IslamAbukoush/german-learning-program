@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "python3 build_vercel.py",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/audio/:id(066399c5204672ad|06cb6c291501e7d4|0919faa4bf924572|0a763c7d8354c5d8|0d561bbc5bf15c63|11239872d178729a|13c0cc9b8d35e37f|17a441c5e81973ae|1e1cdec7483abe88|1f6044eb9194819e|1fb2f3ca038c938b|20c62e49eaaf34ad|217e3171d284d94a|24d3410aac5882c4|266a2d74b84a28f0|275082f3781b43bf|2ae3016e365168bb|2f0ec747beed8288|31d48f5b1ddba11a|39088faee2f1d10f|3cee866e173ffa8e|467ea3d0316cd7e0|5008a038313f00f5|5102cf442b097116|514d126d89986a34|51dcbe84957689ab|535b8edb2ec867d7|5935eee70184a0ed|5d99599b60a043d4|6233d70a7147a643|6a3024d79824cc10|6f581f7e40bd5cd1|740fc4991133b152|7b955928c0ba41a5|7dad0d9d765d65b1|7e7d8c699ee576ce|813b6c181061cdf5|841ff4d4dfcc19bd|8996e8ead15789d3|8a198b0a7339f90f|907a3efd95c6f4d4|98970d1a1b801acf|9c9652f8d936afaf|a1d9890884c1b4b9|aa58b21b01d6b8a9|af03a3f0d76e1558|b2e07b1cd677c28e|b9c36ec91f40c456|bb8c8605c55dcc2d|cba3bf6ff960e9d0|cc7e4412564ba8a7|d1759198baa0eef6|d54223d4831a5a31|de2278dc9494c182|e301a55729c63945|efb4bb90fd8582bf|f1b7384743db3616|f5b6e6eedd3dfc4c|f9c202035068db9b|fb8e20fc2e4c3f24|fe263064ba02eaea|fe368c72682ec4db)",
+      "destination": "/recordings/:id.ogg"
+    },
+    {
+      "source": "/audio/:id",
+      "destination": "/recordings/:id.mp3"
+    },
+    {
+      "source": "/media/:id",
+      "destination": "/photos/:id.webp"
+    }
+  ]
+}
